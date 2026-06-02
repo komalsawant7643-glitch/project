@@ -1,4 +1,11 @@
+
+
 resource "azurerm_resource_group" "komalprojectrg1" {
   name = "komalprojectrg"
+  location = "west us"
+}
+
+resource "azurerm_resource_group" "komalprojectrg2" {
+  name = "komalprojectrgs"
   location = "west us"
 }
